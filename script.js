@@ -218,34 +218,38 @@ function updateLocationDisplay(location) {
 }
 
 // Update environmental data
+// Update environmental data
 function updateEnvironmentalData(location) {
-    document.getElementById('temperatureValue').textContent = 
+    document.getElementById('temperatureValue').textContent =
         location.data.temperature.current.toFixed(1);
-    document.getElementById('radiationValue').textContent = 
+    document.getElementById('radiationValue').textContent =
         location.data.radiation.current.toFixed(2);
-    document.getElementById('pressureValue').textContent = 
+    document.getElementById('pressureValue').textContent =
         location.data.atmosphere.pressure;
-    document.getElementById('windSpeedValue').textContent = 
+    document.getElementById('windSpeedValue').textContent =
         location.data.wind.speed.toFixed(1);
-    document.getElementById('humidityValue').textContent = 
+    document.getElementById('humidityValue').textContent =
         location.data.humidity.current.toFixed(2);
-    document.getElementById('uvIndexValue').textContent = 
+    document.getElementById('uvIndexValue').textContent =
         location.data.uvIndex.current.toFixed(1);
-    document.getElementById('elevationValue').textContent = 
+    document.getElementById('elevationValue').textContent =
         location.elevation.toFixed(1);
-
+    document.getElementById('bacteriaDensityValue').textContent =
+        location.data.bacteriaDensity.current.toFixed(2);
     // Update data colors
     const tempElement = document.getElementById('temperatureValue');
     const radElement = document.getElementById('radiationValue');
     const humidityElement = document.getElementById('humidityValue');
     const uvElement = document.getElementById('uvIndexValue');
     const elevationElement = document.getElementById('elevationValue');
-    
+    const bacteriaDensityElement = document.getElementById('bacteriaDensityValue');
+
     tempElement.style.color = getTemperatureColor(location.data.temperature.current);
     radElement.style.color = getRadiationColor(location.data.radiation.current);
     humidityElement.style.color = getHumidityColor(location.data.humidity.current);
     uvElement.style.color = getUVIndexColor(location.data.uvIndex.current);
     elevationElement.style.color = getElevationColor(location.elevation);
+    bacteriaDensityElement.style.color = getBacteriaDensityColor(location.data.bacteriaDensity.current);
 }
 
 // Initialize chart

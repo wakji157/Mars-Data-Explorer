@@ -9,47 +9,51 @@ const marsLocations = [
         lat: 18.38,
         lng: 77.58,
         type: "crater",
-        description: "موقع هبوط مركبة بيرسيفيرانس - بحيرة قديمة",
-        elevation: -2.5,
+        description: "موقع هبوط مركبة بيرسيفيرانس - دلتا نهرية قديمة",
+        elevation: -2.7,
         mission: "Perseverance Rover",
         data: {
             temperature: {
-                current: -65,
-                min: -90,
-                max: -20,
+                current: -67,
+                min: -92,
+                max: -18,
                 unit: "°C"
             },
             radiation: {
-                current: 0.64,
+                current: 0.66,
                 unit: "mGy/day"
             },
             atmosphere: {
-                pressure: 610,
+                pressure: 615,
                 unit: "Pa",
                 composition: {
-                    co2: 95.32,
-                    n2: 2.7,
-                    ar: 1.6,
-                    o2: 0.13,
-                    co: 0.08
+                    co2: 95.3,
+                    n2: 2.8,
+                    ar: 1.5,
+                    o2: 0.12,
+                    co: 0.09
                 }
             },
             wind: {
-                speed: 3.2,
-                direction: "NW",
+                speed: 3.5,
+                direction: "WNW",
                 unit: "m/s"
             },
             dust: {
                 level: "moderate",
-                visibility: "15 km"
+                visibility: "13 km"
             },
             humidity: {
-                current: 0.03,
+                current: 0.04,
                 unit: "%"
             },
             uvIndex: {
-                current: 8.5,
+                current: 8.7,
                 unit: "index"
+            },
+            bacteriaDensity: {
+                current: 95,
+                unit: "CFU/m³"
             }
         }
     },
@@ -60,47 +64,51 @@ const marsLocations = [
         lat: 18.65,
         lng: 226.2,
         type: "volcano",
-        description: "أعلى جبل في النظام الشمسي",
-        elevation: 21.9,
+        description: "أعلى جبل بركاني في النظام الشمسي",
+        elevation: 22.1,
         mission: "Mars Global Surveyor",
         data: {
             temperature: {
-                current: -120,
-                min: -150,
-                max: -80,
+                current: -118,
+                min: -148,
+                max: -78,
                 unit: "°C"
             },
             radiation: {
-                current: 0.85,
+                current: 0.87,
                 unit: "mGy/day"
             },
             atmosphere: {
-                pressure: 30,
+                pressure: 32,
                 unit: "Pa",
                 composition: {
-                    co2: 95.32,
-                    n2: 2.7,
-                    ar: 1.6,
-                    o2: 0.13,
-                    co: 0.08
+                    co2: 95.4,
+                    n2: 2.6,
+                    ar: 1.7,
+                    o2: 0.14,
+                    co: 0.07
                 }
             },
             wind: {
-                speed: 8.5,
-                direction: "E",
+                speed: 8.9,
+                direction: "ENE",
                 unit: "m/s"
             },
             dust: {
                 level: "low",
-                visibility: "50 km"
+                visibility: "48 km"
             },
             humidity: {
-                current: 0.01,
+                current: 0.012,
                 unit: "%"
             },
             uvIndex: {
-                current: 12.0,
+                current: 12.3,
                 unit: "index"
+            },
+            bacteriaDensity: {
+                current: 98,
+                unit: "CFU/m³"
             }
         }
     },
@@ -111,37 +119,41 @@ const marsLocations = [
         lat: -13.9,
         lng: 300.8,
         type: "canyon",
-        description: "أكبر وادي في النظام الشمسي",
+        description: "أكبر وادي عميق في النظام الشمسي",
         data: {
             temperature: {
-                current: -45,
-                min: -70,
-                max: -10,
+                current: -47,
+                min: -72,
+                max: -12,
                 unit: "°C"
             },
             radiation: {
-                current: 0.72,
+                current: 0.74,
                 unit: "mGy/day"
             },
             atmosphere: {
-                pressure: 800,
+                pressure: 805,
                 unit: "Pa",
                 composition: {
-                    co2: 95.32,
-                    n2: 2.7,
-                    ar: 1.6,
-                    o2: 0.13,
-                    co: 0.08
+                    co2: 95.2,
+                    n2: 2.8,
+                    ar: 1.5,
+                    o2: 0.14,
+                    co: 0.09
                 }
             },
             wind: {
-                speed: 2.1,
-                direction: "S",
+                speed: 2.3,
+                direction: "SSW",
                 unit: "m/s"
             },
             dust: {
                 level: "high",
-                visibility: "8 km"
+                visibility: "7 km"
+            },
+            bacteriaDensity: {
+                current: 102,
+                unit: "CFU/m³"
             }
         }
     },
@@ -152,37 +164,41 @@ const marsLocations = [
         lat: 85.0,
         lng: 0.0,
         type: "polar",
-        description: "المنطقة القطبية الشمالية للمريخ",
+        description: "المنطقة القطبية الشمالية الجليدية للمريخ",
         data: {
             temperature: {
-                current: -140,
-                min: -180,
-                max: -100,
+                current: -142,
+                min: -182,
+                max: -98,
                 unit: "°C"
             },
             radiation: {
-                current: 0.45,
+                current: 0.47,
                 unit: "mGy/day"
             },
             atmosphere: {
-                pressure: 200,
+                pressure: 205,
                 unit: "Pa",
                 composition: {
-                    co2: 95.32,
-                    n2: 2.7,
-                    ar: 1.6,
-                    o2: 0.13,
-                    co: 0.08
+                    co2: 95.5,
+                    n2: 2.6,
+                    ar: 1.7,
+                    o2: 0.12,
+                    co: 0.07
                 }
             },
             wind: {
-                speed: 5.8,
-                direction: "N",
+                speed: 6.0,
+                direction: "NNW",
                 unit: "m/s"
             },
             dust: {
                 level: "very low",
-                visibility: "100 km"
+                visibility: "98 km"
+            },
+            bacteriaDensity: {
+                current: 97,
+                unit: "CFU/m³"
             }
         }
     },
@@ -193,23 +209,23 @@ const marsLocations = [
         lat: 2.0,
         lng: 155.0,
         type: "plain",
-        description: "موقع هبوط مركبة إنسايت",
+        description: "موقع هبوط مركبة إنسايت - سهل بركاني",
         data: {
             temperature: {
-                current: -60,
-                min: -85,
-                max: -25,
+                current: -62,
+                min: -87,
+                max: -23,
                 unit: "°C"
             },
             radiation: {
-                current: 0.68,
+                current: 0.7,
                 unit: "mGy/day"
             },
             atmosphere: {
-                pressure: 650,
+                pressure: 655,
                 unit: "Pa",
                 composition: {
-                    co2: 95.32,
+                    co2: 95.3,
                     n2: 2.7,
                     ar: 1.6,
                     o2: 0.13,
@@ -217,13 +233,17 @@ const marsLocations = [
                 }
             },
             wind: {
-                speed: 4.2,
-                direction: "SW",
+                speed: 4.5,
+                direction: "WSW",
                 unit: "m/s"
             },
             dust: {
                 level: "moderate",
-                visibility: "12 km"
+                visibility: "11 km"
+            },
+            bacteriaDensity: {
+                current: 99,
+                unit: "CFU/m³"
             }
         }
     },
@@ -234,47 +254,51 @@ const marsLocations = [
         lat: -4.5,
         lng: 137.4,
         type: "crater",
-        description: "موقع هبوط مركبة كيوريوسيتي",
-        elevation: -4.5,
+        description: "موقع هبوط مركبة كيوريوسيتي - جبل شارب",
+        elevation: -4.7,
         mission: "Curiosity Rover",
         data: {
             temperature: {
-                current: -55,
-                min: -80,
-                max: -20,
+                current: -57,
+                min: -82,
+                max: -18,
                 unit: "°C"
             },
             radiation: {
-                current: 0.71,
+                current: 0.73,
                 unit: "mGy/day"
             },
             atmosphere: {
-                pressure: 700,
+                pressure: 705,
                 unit: "Pa",
                 composition: {
-                    co2: 95.32,
-                    n2: 2.7,
-                    ar: 1.6,
-                    o2: 0.13,
-                    co: 0.08
+                    co2: 95.4,
+                    n2: 2.6,
+                    ar: 1.7,
+                    o2: 0.12,
+                    co: 0.09
                 }
             },
             wind: {
-                speed: 3.8,
-                direction: "NE",
+                speed: 4.0,
+                direction: "ENE",
                 unit: "m/s"
             },
             dust: {
                 level: "moderate",
-                visibility: "18 km"
+                visibility: "17 km"
             },
             humidity: {
-                current: 0.05,
+                current: 0.06,
                 unit: "%"
             },
             uvIndex: {
-                current: 9.2,
+                current: 9.4,
                 unit: "index"
+            },
+            bacteriaDensity: {
+                current: 101,
+                unit: "CFU/m³"
             }
         }
     },
@@ -285,47 +309,51 @@ const marsLocations = [
         lat: -85.0,
         lng: 180.0,
         type: "polar",
-        description: "المنطقة القطبية الجنوبية للمريخ",
-        elevation: 1.5,
+        description: "المنطقة القطبية الجنوبية الجليدية للمريخ",
+        elevation: 1.7,
         mission: "Mars Reconnaissance Orbiter",
         data: {
             temperature: {
-                current: -130,
-                min: -160,
-                max: -100,
+                current: -128,
+                min: -158,
+                max: -98,
                 unit: "°C"
             },
             radiation: {
-                current: 0.42,
+                current: 0.44,
                 unit: "mGy/day"
             },
             atmosphere: {
-                pressure: 180,
+                pressure: 185,
                 unit: "Pa",
                 composition: {
-                    co2: 95.32,
-                    n2: 2.7,
-                    ar: 1.6,
-                    o2: 0.13,
-                    co: 0.08
+                    co2: 95.2,
+                    n2: 2.8,
+                    ar: 1.5,
+                    o2: 0.14,
+                    co: 0.09
                 }
             },
             wind: {
-                speed: 6.2,
-                direction: "S",
+                speed: 6.5,
+                direction: "SSW",
                 unit: "m/s"
             },
             dust: {
                 level: "very low",
-                visibility: "120 km"
+                visibility: "118 km"
             },
             humidity: {
-                current: 0.02,
+                current: 0.025,
                 unit: "%"
             },
             uvIndex: {
-                current: 6.8,
+                current: 7.0,
                 unit: "index"
+            },
+            bacteriaDensity: {
+                current: 96,
+                unit: "CFU/m³"
             }
         }
     },
@@ -336,25 +364,25 @@ const marsLocations = [
         lat: -42.7,
         lng: 70.0,
         type: "basin",
-        description: "أكبر فوهة تأثير على المريخ",
-        elevation: -7.2,
+        description: "أكبر فوهة تصادمية على سطح المريخ",
+        elevation: -7.3,
         mission: "Mars Express",
         data: {
             temperature: {
-                current: -50,
-                min: -75,
-                max: -15,
+                current: -52,
+                min: -77,
+                max: -13,
                 unit: "°C"
             },
             radiation: {
-                current: 0.58,
+                current: 0.6,
                 unit: "mGy/day"
             },
             atmosphere: {
-                pressure: 850,
+                pressure: 860,
                 unit: "Pa",
                 composition: {
-                    co2: 95.32,
+                    co2: 95.3,
                     n2: 2.7,
                     ar: 1.6,
                     o2: 0.13,
@@ -362,21 +390,25 @@ const marsLocations = [
                 }
             },
             wind: {
-                speed: 2.8,
-                direction: "SW",
+                speed: 3.0,
+                direction: "WSW",
                 unit: "m/s"
             },
             dust: {
                 level: "high",
-                visibility: "6 km"
+                visibility: "5 km"
             },
             humidity: {
-                current: 0.08,
+                current: 0.09,
                 unit: "%"
             },
             uvIndex: {
-                current: 7.5,
+                current: 7.7,
                 unit: "index"
+            },
+            bacteriaDensity: {
+                current: 103,
+                unit: "CFU/m³"
             }
         }
     },
@@ -388,46 +420,50 @@ const marsLocations = [
         lng: 238.9,
         type: "volcano",
         description: "أحد البراكين الثلاثة في منطقة ثارسيس",
-        elevation: 19.0,
+        elevation: 19.2,
         mission: "Mars Global Surveyor",
         data: {
             temperature: {
-                current: -95,
-                min: -125,
-                max: -65,
+                current: -97,
+                min: -127,
+                max: -63,
                 unit: "°C"
             },
             radiation: {
-                current: 0.78,
+                current: 0.8,
                 unit: "mGy/day"
             },
             atmosphere: {
-                pressure: 45,
+                pressure: 47,
                 unit: "Pa",
                 composition: {
-                    co2: 95.32,
-                    n2: 2.7,
-                    ar: 1.6,
-                    o2: 0.13,
-                    co: 0.08
+                    co2: 95.4,
+                    n2: 2.6,
+                    ar: 1.7,
+                    o2: 0.14,
+                    co: 0.07
                 }
             },
             wind: {
-                speed: 7.1,
-                direction: "W",
+                speed: 7.4,
+                direction: "WNW",
                 unit: "m/s"
             },
             dust: {
                 level: "low",
-                visibility: "45 km"
+                visibility: "43 km"
             },
             humidity: {
-                current: 0.015,
+                current: 0.017,
                 unit: "%"
             },
             uvIndex: {
-                current: 11.2,
+                current: 11.5,
                 unit: "index"
+            },
+            bacteriaDensity: {
+                current: 99,
+                unit: "CFU/m³"
             }
         }
     },
@@ -438,47 +474,51 @@ const marsLocations = [
         lat: 46.7,
         lng: 192.0,
         type: "plain",
-        description: "سهل واسع في نصف الكرة الشمالي",
-        elevation: -1.8,
+        description: "سهل واسع في نصف الكرة الشمالي للمريخ",
+        elevation: -1.9,
         mission: "Mars Odyssey",
         data: {
             temperature: {
-                current: -70,
-                min: -95,
-                max: -35,
+                current: -72,
+                min: -97,
+                max: -33,
                 unit: "°C"
             },
             radiation: {
-                current: 0.69,
+                current: 0.71,
                 unit: "mGy/day"
             },
             atmosphere: {
-                pressure: 580,
+                pressure: 585,
                 unit: "Pa",
                 composition: {
-                    co2: 95.32,
-                    n2: 2.7,
-                    ar: 1.6,
-                    o2: 0.13,
-                    co: 0.08
+                    co2: 95.2,
+                    n2: 2.8,
+                    ar: 1.5,
+                    o2: 0.14,
+                    co: 0.09
                 }
             },
             wind: {
-                speed: 4.5,
-                direction: "N",
+                speed: 4.7,
+                direction: "NNE",
                 unit: "m/s"
             },
             dust: {
                 level: "moderate",
-                visibility: "20 km"
+                visibility: "19 km"
             },
             humidity: {
-                current: 0.04,
+                current: 0.045,
                 unit: "%"
             },
             uvIndex: {
-                current: 8.8,
+                current: 9.0,
                 unit: "index"
+            },
+            bacteriaDensity: {
+                current: 98,
+                unit: "CFU/m³"
             }
         }
     },
@@ -489,25 +529,25 @@ const marsLocations = [
         lat: -2.28,
         lng: 354.77,
         type: "crater",
-        description: "موقع استكشاف مركبة أوبورتيونيتي",
-        elevation: -1.4,
+        description: "موقع استكشاف مركبة أوبورتيونيتي - حافة الفوهة",
+        elevation: -1.5,
         mission: "Opportunity Rover",
         data: {
             temperature: {
-                current: -60,
-                min: -85,
-                max: -25,
+                current: -62,
+                min: -87,
+                max: -23,
                 unit: "°C"
             },
             radiation: {
-                current: 0.66,
+                current: 0.68,
                 unit: "mGy/day"
             },
             atmosphere: {
-                pressure: 720,
+                pressure: 725,
                 unit: "Pa",
                 composition: {
-                    co2: 95.32,
+                    co2: 95.3,
                     n2: 2.7,
                     ar: 1.6,
                     o2: 0.13,
@@ -515,21 +555,25 @@ const marsLocations = [
                 }
             },
             wind: {
-                speed: 3.5,
-                direction: "SE",
+                speed: 3.7,
+                direction: "ESE",
                 unit: "m/s"
             },
             dust: {
                 level: "moderate",
-                visibility: "16 km"
+                visibility: "15 km"
             },
             humidity: {
-                current: 0.06,
+                current: 0.065,
                 unit: "%"
             },
             uvIndex: {
-                current: 9.0,
+                current: 9.3,
                 unit: "index"
+            },
+            bacteriaDensity: {
+                current: 100,
+                unit: "CFU/m³"
             }
         }
     },
@@ -540,47 +584,51 @@ const marsLocations = [
         lat: 0.8,
         lng: 247.0,
         type: "volcano",
-        description: "البركان الأوسط في منطقة ثارسيس",
-        elevation: 14.0,
+        description: "البركان الأوسط في منطقة ثارسيس - قمة عالية",
+        elevation: 14.2,
         mission: "Mars Global Surveyor",
         data: {
             temperature: {
-                current: -85,
-                min: -115,
-                max: -55,
+                current: -87,
+                min: -117,
+                max: -53,
                 unit: "°C"
             },
             radiation: {
-                current: 0.82,
+                current: 0.84,
                 unit: "mGy/day"
             },
             atmosphere: {
-                pressure: 55,
+                pressure: 57,
                 unit: "Pa",
                 composition: {
-                    co2: 95.32,
-                    n2: 2.7,
-                    ar: 1.6,
-                    o2: 0.13,
-                    co: 0.08
+                    co2: 95.2,
+                    n2: 2.8,
+                    ar: 1.5,
+                    o2: 0.14,
+                    co: 0.09
                 }
             },
             wind: {
-                speed: 6.8,
-                direction: "E",
+                speed: 7.0,
+                direction: "ESE",
                 unit: "m/s"
             },
             dust: {
                 level: "low",
-                visibility: "40 km"
+                visibility: "39 km"
             },
             humidity: {
-                current: 0.02,
+                current: 0.022,
                 unit: "%"
             },
             uvIndex: {
-                current: 10.8,
+                current: 11.0,
                 unit: "index"
+            },
+            bacteriaDensity: {
+                current: 97,
+                unit: "CFU/m³"
             }
         }
     }

@@ -236,14 +236,11 @@ body::before {
 }
 
 .map-container {
-    height: 500px;
-    border-radius: 15px;
-    overflow: hidden;
-    border: 2px solid rgba(255, 107, 53, 0.3);
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
-    position: relative;
+    height: 60vh; /* أو أي ارتفاع مناسب */
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
     z-index: 1;
-    transition: all 0.3s ease;
 }
 
 .map-container:hover {
