@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mars Data Explorer - Mars Environmental Data Explorer</title>
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1><i class="fas fa-globe-americas"></i> Mars Data Explorer</h1>
+                <p>Mars Environmental Data Explorer</p>
+            </div>
+            <div class="header-controls">
+                <button id="refreshBtn" class="btn btn-primary">
+                    <i class="fas fa-sync-alt"></i> Refresh Data
+                </button>
+                <button id="exportBtn" class="btn btn-secondary">
+                    <i class="fas fa-download"></i> Export Data
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Map Section -->
+            <section class="map-section">
+                <div class="section-header">
+                    <h2><i class="fas fa-map"></i> Interactive Mars Map</h2>
+                    <div class="map-controls">
+                        <select id="dataTypeSelect">
+                            <option value="temperature">Temperature</option>
+                            <option value="radiation">Radiation</option>
+                            <option value="atmosphere">Atmosphere</option>
+                            <option value="humidity">Humidity</option>
+                            <option value="uvIndex">UV Index</option>
+                            <option value="elevation">Elevation</option>
+                        </select>
+                        <button id="toggleSatellite" class="btn btn-small">
+                            <i class="fas fa-satellite"></i> Satellite View
+                        </button>
+                        <button id="toggleTerrain" class="btn btn-small">
+                            <i class="fas fa-mountain"></i> Terrain View
+                        </button>
+                    </div>
+                </div>
+                <div id="marsMap" class="map-container"></div>
+            </section>
+
+            <!-- Data Display Section -->
+            <section class="data-section">
+                <div class="data-panels">
+                    <!-- Current Location Data -->
+                    <div class="data-panel">
+                        <h3><i class="fas fa-map-marker-alt"></i> Selected Location Data</h3>
+                        <div id="locationData" class="location-info">
+                            <p>Click on a location on the map to display data</p>
+                        </div>
+                    </div>
+
+                    <!-- Environmental Data -->
+                    <div class="data-panel">
+                        <h3><i class="fas fa-thermometer-half"></i> Environmental Data</h3>
+                        <div class="data-grid">
+                            <div class="data-item">
+                                <div class="data-label">Temperature</div>
+                                <div id="temperatureValue" class="data-value">--</div>
+                                <div class="data-unit">°C</div>
+                            </div>
+                            <div class="data-item">
+                                <div class="data-label">Radiation</div>
+                                <div id="radiationValue" class="data-value">--</div>
+                                <div class="data-unit">μGy/h</div>
+                            </div>
+                            <div class="data-item">
+                                <div class="data-label">Atmospheric Pressure</div>
+                                <div id="pressureValue" class="data-value">--</div>
+                                <div class="data-unit">Pa</div>
+                            </div>
+                            <div class="data-item">
+                                <div class="data-label">Wind Speed</div>
+                                <div id="windSpeedValue" class="data-value">--</div>
+                                <div class="data-unit">m/s</div>
+                            </div>
+                            <div class="data-item">
+                                <div class="data-label">Humidity</div>
+                                <div id="humidityValue" class="data-value">--</div>
+                                <div class="data-unit">%</div>
+                            </div>
+                            <div class="data-item">
+                                <div class="data-label">UV Index</div>
+                                <div id="uvIndexValue" class="data-value">--</div>
+                                <div class="data-unit">index</div>
+                            </div>
+                            <div class="data-item">
+                                <div class="data-label">Elevation</div>
+                                <div id="elevationValue" class="data-value">--</div>
+                                <div class="data-unit">km</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts Section -->
+                <div class="charts-section">
+                    <div class="chart-container">
+                        <h3><i class="fas fa-chart-line"></i> Time Series Data Chart</h3>
+                        <canvas id="dataChart"></canvas>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Mars Data Explorer. All rights reserved.</p>
+            <p>Data provided by NASA Mars Weather Service</p>
+        </footer>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="loading-spinner">
+            <i class="fas fa-satellite-dish fa-spin"></i>
+            <p>Loading Mars data...</p>
+        </div>
+    </div>
+
+    <!-- Export Modal -->
+    <div id="exportModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Export Data</h3>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p>Select export format:</p>
+                <div class="export-options">
+                    <button id="exportCSV" class="btn btn-primary">
+                        <i class="fas fa-file-csv"></i> CSV
+                    </button>
+                    <button id="exportJSON" class="btn btn-primary">
+                        <i class="fas fa-file-code"></i> JSON
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="marsData.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
